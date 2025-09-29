@@ -1,7 +1,7 @@
 class Calculator
 {
     public:
-        int Add (int, int);
-        int Sub (double,double);
-        int Mul (double,double);
+        int Add (double a, double b);
+        int Sub (double a, double b);
+        int Mul (double a, double b);
 };
